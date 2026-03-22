@@ -1,0 +1,13 @@
+# ==== BLACKWELL SUITE v3.0 REQUIREMENTS ====
+# Motores de Imagen y UI
+Pillow
+windnd
+packaging
+
+# Utilidades de Sistema
+psutil
+darkdetect
+
+# Núcleos de Hardware (Cargados por el .bat)
+# torch
+# torchvision

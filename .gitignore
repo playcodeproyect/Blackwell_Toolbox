@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+Blackwell_Production/
+Blackwell_Assets_Hub/
+Blackwell_Styled_Folders/
+.vscode/
