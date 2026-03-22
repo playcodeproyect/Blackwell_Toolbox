@@ -1,45 +1,66 @@
 # 🏭 Blackwell Toolbox v3.7: Master Asset Factory
-**Professional Content Creation & Folder Styling Suite | Optimized for NVIDIA RTX 5070 (sm_120)**
-
-Blackwell Toolbox is a "One-Click" automation station designed for digital creators. Drop a single image, and the engine will generate a complete production pack and a styled project folder instantly.
-
-## 🚀 Key Features
-* **One-Click Factory**: Drop an image to generate Icons, Banners, Watermarks, and Logos simultaneously.
-* **Auto-Folder Styler**: Automatically creates a dated project folder and applies the image as a high-quality cover.
-* **Global Architecture**: Multilingual support (EN, ES, ZH, PT, FR) with an industrial UI.
-* **Blackwell Synergy**: Hardware-accelerated processing for the RTX 5070 series.
-
-## 📦 Assets Generated
-Each drop creates a `Project_Timestamp` folder containing:
-* `standalone_icon.ico`: Standard square icon for apps/shortcuts.
-* `logo_circular.png`: Perfect for social media profiles.
-* `banner_16_9.png`: Optimized for YouTube/Twitter headers.
-* `watermark.png`: 50% opacity overlay for video branding.
-* `folder_cover.ico`: Invisible system file that powers the folder's visual cover.
-
-## 🛠 Quick Start
-1.  Run `Lanzador_Suite.bat` to initialize the environment and install Blackwell cores.
-2.  Select your language from the top menu.
-3.  **Drop an image** into the main zone.
-4.  The system will automatically open the production hub with your new styled folder.
+**Professional Content Creation & Folder Styling Suite | Optimized for NVIDIA Blackwell (sm_120)**
 
 ---
-### 🇪🇸 Descripción (Español)
-Blackwell Toolbox es una estación de automatización de **"un solo clic"** diseñada para creadores digitales. Suelta una sola imagen y el motor generará un paquete de producción completo y una carpeta de proyecto estilizada automáticamente con su propia portada.
 
-#### 🚀 Características Principales
-* **Fábrica de un solo clic**: Genera Iconos, Banners, Marcas de Agua y Logos simultáneamente.
-* **Estilizador Automático**: Crea carpetas fechadas y aplica la imagen como una portada de sistema de alta calidad.
-* **Arquitectura Global**: Soporte multilingüe (EN, ES, ZH, PT, FR) con interfaz industrial.
-* **Sinergia Blackwell**: Procesamiento acelerado por hardware para la serie RTX 5070.
+## 🇺🇸 Detailed Usage Guide (English)
 
-#### 📦 Activos Generados
-Cada carga crea una carpeta `Project_Fecha_Hora` con:
-* `standalone_icon.ico`: Icono cuadrado estándar para apps o accesos directos.
-* `logo_circular.png`: Logo perfecto para perfiles de redes sociales.
-* `banner_16_9.png`: Optimizado para encabezados de YouTube o Twitter.
-* `watermark.png`: Marca de agua con 50% de opacidad para branding de video.
-* `folder_cover.ico`: Archivo de sistema que potencia la portada visual de la carpeta.
+Blackwell Toolbox is a "Zero Configuration" solution designed to transform a single image into a complete digital brand ecosystem.
+
+### 🛠️ Installation & Ignition Process
+1.  **Launch the Bunker**: Double-click on `Lanzador_Suite.bat`.
+2.  **VENV Automation**: The system checks for first-time setup. If needed, it creates an isolated Virtual Environment (`venv`) to keep your OS clean.
+3.  **Core Injection**: It automatically downloads required libraries (`Pillow`, `windnd`, etc.) and **PyTorch** cores optimized for NVIDIA's **sm_120** architecture.
+4.  **Startup**: Once the configuration is complete, the industrial UI opens automatically.
+
+### 🎨 "One-Click" Workflow
+* **Step 1**: Select your language (EN, ES, ZH, PT, FR) from the top menu.
+* **Step 2**: Drop any image (`.png`, `.jpg`, `.webp`) into the main zone.
+* **Step 3 (Automatic)**: The Blackwell engine processes the image and creates a production folder in `Blackwell_Production` named with the exact date and time.
+* **Step 4 (Result)**: The folder opens by itself, showing all generated assets (Icons, Banners, Watermarks) and sporting its new **custom folder cover**.
 
 ---
-*Developed by Playcode Project - 2026*
+
+## 🇪🇸 Guía de Uso Detallada (Español)
+
+### 🛠️ Proceso de Instalación e Ignición
+1.  **Ejecución del Búnker**: Haz doble clic en `Lanzador_Suite.bat`.
+2.  **Automatización VENV**: El sistema crea un Entorno Virtual (`venv`) aislado automáticamente.
+3.  **Inyección de Núcleos**: Descarga de librerías y núcleos **PyTorch** para arquitectura **sm_120**.
+4.  **Arranque**: La interfaz industrial se abre sola tras la configuración.
+
+### 🎨 Flujo de Trabajo "One-Click"
+* **Paso 1**: Selecciona tu idioma en el menú superior.
+* **Paso 2**: Suelta una imagen en la zona central.
+* **Paso 3**: El motor crea una carpeta fechada en `Blackwell_Production`.
+* **Paso 4**: La carpeta se abre mostrando los activos y su **portada personalizada**.
+
+---
+
+## 📦 Assets Generated / Activos Generados
+* `standalone_icon.ico`: Standard square icon / Icono cuadrado estándar.
+* `logo_circular.png`: Social media profile logo / Logo para redes sociales.
+* `banner_16_9.png`: YouTube/Twitter header / Encabezado optimizado.
+* `watermark.png`: 50% opacity branding / Marca de agua transparente.
+* `folder_cover.ico`: System file for folder aesthetics / Archivo de sistema para la portada.
+
+---
+
+## 💻 Compatibilidad de Hardware / Hardware Compatibility
+
+| GPU Series | Architecture | Support Level |
+| :--- | :--- | :--- |
+| **NVIDIA RTX 5090 / 5080 / 5070** | **Blackwell (sm_120)** | **Native (Ultra Fast)** |
+| **NVIDIA RTX 40 / 30 Series** | Ada / Ampere | Full Support |
+| **Integrated / CPU** | Ryzen / Intel | Software Mode |
+
+---
+
+## 🗺️ Roadmap: Próximas Mejoras / Future Improvements
+- [ ] **AI Upscaling / Escalado IA**: Super-resolution for low-quality icons / Súper-resolución para iconos.
+- [ ] **Animated Covers / Portadas Animadas**: Experimental GIF folder covers / Soporte experimental para GIFs.
+- [ ] **Video Assets / Activos de Video**: 3-second logo intro generation / Generación de intros de 3 segundos.
+- [ ] **Cloud Sync / Sincronización**: Optional Google Drive sync / Sincronización con la nube.
+
+---
+*Developed by Playcode Project - March 2026*
